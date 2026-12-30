@@ -86,7 +86,7 @@ curl -fsSL -o .claude/skills/ai-release-readiness/SKILL.md \
 - 新しく作った8件では、Claude Haiku が、進めてよい案件を1件止めすぎました（スキルなしでも1件）。軽いモデルで使うときは、止める理由が具体的かを人が見てください。
 - 架空の事例を各1回ずつ試した小さな結果です。人間の専門家の監修は受けていません。実務の安全は保証しません。
 
-方法、負けた版の結果、限界は [EVALUATION.md](EVALUATION.md)、問題と回答の全文は [BENCHMARK.md](BENCHMARK.md) にあります。
+方法、負けた版の結果、限界は [EVALUATION.md](EVALUATION.md)、問題と、この版の回答の全文は [BENCHMARK.md](BENCHMARK.md) にあります。
 
 ## 参考資料の扱い
 
