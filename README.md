@@ -17,7 +17,7 @@
 | [information-design](./information-design/SKILL.md) | スライド・レポート・ダッシュボード・提案書の情報設計。わかりやすく・比較しやすく・誤解なく伝えるための設計原則を適用 | 「情報設計してレビューして」 |
 | [public-dashboard-design](./public-dashboard-design/SKILL.md) | 公共ダッシュボードや説明責任が求められる資料に対して、誤解防止・比較しやすさ・信頼性確保を優先した設計ルールを適用 | 「公共向けのダッシュボードをレビューして」 |
 | [astro-marketing-site-launch](./astro-marketing-site-launch/SKILL.md) | Astro等の静的マーケ/ブログ/LPを守り(SEO/AIO)・回遊・体験(モバイル/a11y)・信頼(ポリシー/外部送信/フォーム)・攻め(CWV/CRO/計測)・堅牢・運用の視点で作る/監査するチェックリスト。プライバシーポリシー12章立て・AI利用方針・外部送信規律の踏襲パターン含む | 「新しいサイト/LPを作る」「公開前チェックして」「SEO/モバイル/ポリシーを見て」 |
-| [ai-release-readiness](./ai-release-readiness/README.md) | AIで作った画像・文章・広告・アプリ・エージェント・業務の仕組みを、公開・納品・本番利用の前にレビュー。どこを止め、どこは進めてよく、何を確かめれば先へ進めるかを、担当・残す記録・公的資料のリンクつきで返す。Claude・Gemini・GPT で試した[評価](./ai-release-readiness/EVALUATION.md)つき | 「公開前レビューして」「この画像、商品に使って大丈夫？」 |
+| [ai-release-readiness](./ai-release-readiness/README.md) | AIで作った画像・文章・広告・アプリ・エージェントを、公開・納品・業務利用の前にレビュー。法律やセキュリティが専門でない人に、なぜ危ないのか、最初にどこを確かめるのか、何がそろえば進めるのかを、判定の一覧・解説図・公的資料のリンクつきで解説する。[相談6件と回答の全文](./ai-release-readiness/BENCHMARK.md)つき | 「公開前レビューして」「この画像、商品に使って大丈夫？」 |
 
 ---
 
