@@ -11,7 +11,7 @@
 ## 現状
 
 - ai-dev-harness を適用した直後（2026-09-27）
-- ai-release-readiness v0.8.0 を追加する PR #3（2026-12-31）。マージは本人の承認のあと
+- ai-release-readiness v0.8.0 を公開した（PR #3、2026-12-31）
 
 ## やり残し
 
@@ -19,5 +19,4 @@
 
 ## 次の1手
 
-- ai-release-readiness の PR を本人が承認したらマージし、公開 URL と LICENSE の表示を確かめる
 - PRODUCT.md が書けたら、ARCHITECTURE.md と CLAUDE.md のコマンドを埋める
