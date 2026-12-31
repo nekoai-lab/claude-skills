@@ -12,6 +12,7 @@
 
 - ai-dev-harness を適用した直後（2026-09-27）
 - ai-release-readiness v0.8.1 を公開中（2026-12-31。v0.8.0 は PR #3）
+- README を更新（2026-12-31）：Claude Code 以外での使い方、関連記事、Author のリンク、LICENSE ファイル
 
 ## やり残し
 

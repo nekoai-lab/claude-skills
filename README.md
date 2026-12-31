@@ -1,8 +1,10 @@
 # claude-skills
 
-月ねこAI（[@nekoai-lab](https://github.com/nekoai-lab)）が実際に使っているClaude Code SKILL集です。
+AIに仕事を任せるためのスキル（AIに読ませる手順書）と設計ドキュメント集です。月ねこAI（[@nekoai-lab](https://github.com/nekoai-lab)）が実際に使っているものを公開しています。
 
-「呼び出したときだけ読み込まれる」設計なので、トークンを無駄に消費しません。
+Claude Code に登録して使うほか、`SKILL.md` を AIチャットに添付しても使えます。
+
+Claude Code では「呼び出したときだけ読み込まれる」設計なので、トークンを無駄に消費しません。
 実務で育てたSKILLを順次追加していきます。
 
 ---
@@ -34,6 +36,18 @@ curl -o your-project/.claude/skills/security-review/SKILL.md \
   https://raw.githubusercontent.com/nekoai-lab/claude-skills/main/security-review/SKILL.md
 ```
 
+`agent-ops-review` と `astro-marketing-site-launch` は、`SKILL.md` のほかにも使うファイルがあります。フォルダごとコピーしてください。
+
+```bash
+git clone --depth 1 https://github.com/nekoai-lab/claude-skills
+mkdir -p your-project/.claude/skills
+cp -r claude-skills/agent-ops-review your-project/.claude/skills/
+```
+
+### AIチャットで使う
+
+使いたいスキルの `SKILL.md` をダウンロードしてチャットに添付し、「添付のSKILL.mdの手順に従って」と書いて頼みます。パスワードや鍵、許可のない個人情報や社外秘は渡さないでください。
+
 ### 呼び出し方
 
 Claude Codeのチャットで自然に話しかけるだけで自動的に読み込まれます。
@@ -62,9 +76,11 @@ Claude Codeのチャットで自然に話しかけるだけで自動的に読み
 
 ---
 
-## 関連リポジトリ
+## 関連記事・リポジトリ
 
-- [nekoai-lab/agent-design-docs](https://github.com/nekoai-lab/agent-design-docs) — AIエージェント設計思想ドキュメント（Zenn Book付録）
+- [Cursorで爆速開発、でもセキュリティは爆速で崩壊していた](https://zenn.dev/nekoai_lab/articles/6b876ab524de84)（Zenn）：`security-review` を作った経緯と使い方
+- [そのAIエージェント、モデル更新のたびに壊れていませんか？](https://zenn.dev/nekoai_lab/articles/123c908653e77a)（Zenn）：`agent-design-review` の5つの軸の考え方
+- [nekoai-lab/agent-design-docs](https://github.com/nekoai-lab/agent-design-docs)：AIエージェント設計思想ドキュメント（Zenn Book付録）
 
 ---
 
@@ -72,12 +88,20 @@ Claude Codeのチャットで自然に話しかけるだけで自動的に読み
 
 **月ねこAI / nekoai-lab**
 
+生成AIを仕事で使えるようにする設計・実装・運用で、試したこと、詰まったことを記録しています。
+
 - GitHub: [@nekoai-lab](https://github.com/nekoai-lab)
-- Zenn: [月ねこAI](https://zenn.dev/nekoai)
-- note:「月ねこAIニュース」
+- Zenn: [@nekoai_lab](https://zenn.dev/nekoai_lab)（技術記事）
+- note: [月ねこ｜Tsukineko](https://note.com/nekoai_lab)
+  - [月ねこ Lab Notes｜アプリ開発・技術検証ログ](https://note.com/nekoai_lab/m/me7318387c538)
+  - [月ねこ Insights](https://note.com/nekoai_lab/m/m98ef8179c84e)
+  - [AIを使う・つくる人のためのセキュリティノート](https://note.com/nekoai_lab/m/meac1cea5aa16)
+- X: [@nekoai_lab](https://x.com/nekoai_lab)
+
+不具合や見落としは、[Issue](https://github.com/nekoai-lab/claude-skills/issues) で教えてください。個人情報や鍵、社外秘は書かないでください。
 
 ---
 
 ## License
 
-MIT
+[MIT License](./LICENSE)。著作権表示とライセンス文を残せば、商用利用・改変・再配布ができます。無保証です。
