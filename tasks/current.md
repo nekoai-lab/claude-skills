@@ -11,7 +11,7 @@
 ## 現状
 
 - ai-dev-harness を適用した直後（2026-09-27）
-- ai-release-readiness v0.8.0 を公開した（PR #3、2026-12-31）
+- ai-release-readiness v0.8.1 を公開中（2026-12-31。v0.8.0 は PR #3）
 
 ## やり残し
 
